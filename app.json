@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Vallecer_Michael",
+    "slug": "Vallecer_Michael",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/mtv.jpg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/mtv.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/mtv.jpg",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/mtv.jpg"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}
